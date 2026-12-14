@@ -25,6 +25,7 @@ cloud identity security, and hands-on lab development using Microsoft Entra ID.
 
 <ul>
   <li>CompTIA Security+</li>
+  <li>Okta Certified Professional</li>
 </ul>
 
 ---
